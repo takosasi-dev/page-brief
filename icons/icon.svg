@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+<!-- PageBrief のツールバーのアイコンの元。報道の藍の画面に、黄のキーラインの付いた白いテロップの帯と、上限の赤い線の入った尺のメーター。node tools/svg_to_png.mjs で icons/16・32・48・128.png にする -->
+<rect x="4" y="12" width="120" height="104" rx="14" fill="#1b3f7a"/>
+<path d="M20 30h88M20 44h66" stroke="#8fa6cc" stroke-width="6" stroke-linecap="round"/>
+<rect x="14" y="58" width="100" height="5" fill="#f0b400"/>
+<rect x="14" y="63" width="100" height="24" fill="#ffffff"/>
+<path d="M22 75h62" stroke="#1b3f7a" stroke-width="7"/>
+<rect x="14" y="98" width="100" height="7" rx="2" fill="#2d5596"/>
+<rect x="14" y="98" width="66" height="7" rx="2" fill="#e6eaf0"/>
+<rect x="92" y="93" width="5" height="17" fill="#e8402f"/>
+</svg>

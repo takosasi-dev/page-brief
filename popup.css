@@ -1,0 +1,53 @@
+/* PageBrief の画面の見た目。popup と side panel で共通。 */
+:root {
+	color-scheme: light dark;
+	--warn: rgb(196 43 28);
+}
+body {
+	width: 360px;
+	margin: 10px;
+	font: 13px/1.5 system-ui, sans-serif;
+}
+section,
+fieldset,
+#opts,
+.row,
+#over,
+#error {
+	margin: 0 0 8px;
+}
+#title {
+	font-weight: 600;
+}
+#url {
+	word-break: break-all;
+}
+.note {
+	font-size: 12px;
+	opacity: 0.75;
+}
+.warn {
+	color: var(--warn);
+}
+fieldset {
+	padding: 4px 8px;
+}
+#opts {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px 10px;
+}
+#over {
+	padding: 6px;
+	border: 1px solid var(--warn);
+}
+pre {
+	white-space: pre-wrap;
+	word-break: break-all;
+	margin: 4px 0 0;
+}
+textarea {
+	box-sizing: border-box;
+	width: 100%;
+	font: 12px/1.4 ui-monospace, monospace;
+}

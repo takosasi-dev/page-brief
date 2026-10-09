@@ -1,0 +1,35 @@
+<!-- PageBrief のテストページ(D-13)。拡張の中で開くと lib の関数を試し、「PASS n / FAIL m」を出す。 -->
+<!-- #live は選んだ部分の取り出し(FR-3)をこのページ自身で試すための物。 -->
+<!doctype html>
+<html lang="ja">
+	<head>
+		<meta charset="utf-8" />
+		<title>PageBrief のテスト</title>
+		<style>
+			body {
+				font: 13px/1.5 system-ui, sans-serif;
+				margin: 12px;
+			}
+			.fail {
+				color: rgb(196 43 28);
+			}
+		</style>
+	</head>
+	<body>
+		<h1 id="summary">実行中…</h1>
+		<ol id="list"></ol>
+		<div id="live">
+			<p id="livePara">選択の試験の文です。ここを選びます。</p>
+			<textarea id="liveTa">SECRET-LIVE-TEXTAREA</textarea>
+			<div id="liveCe" contenteditable="true">SECRET-LIVE-CE</div>
+			<iframe id="liveFrame" title="枠" srcdoc="<p>枠の中の文</p>"></iframe>
+		</div>
+		<script src="../vendor/readability/Readability.js"></script>
+		<script src="../lib/extract.js"></script>
+		<script src="../lib/format.js"></script>
+		<script src="../lib/split.js"></script>
+		<script src="../lib/settings.js"></script>
+		<script src="../lib/status.js"></script>
+		<script src="run.js"></script>
+	</body>
+</html>
