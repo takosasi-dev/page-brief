@@ -1,6 +1,6 @@
-<img src="icons/128.png" width="96" alt="PageBrief のアイコン">
-
 # PageBrief
+
+![PageBrief の見出しの絵: 長い巻紙と、黄色の線を引いた短い要約の札と、蛍光ペン](docs/hero.png)
 
 開いているページを Chrome に組み込まれた AI(Summarizer API)で要約し、出典の行と「機械要約」の印をつけた Markdown でコピーする Chrome 拡張です。
 
